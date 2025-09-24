@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ground Station Remote Control</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Ground Station Remote Control System</h1>
+
+        <div class="control-panel">
+            
+            <div>
+                <p>ミッションを開始します</p>
+                <button id="startButton">Mission Start</button>
+            </div>
+
+             <div>
+                <p>キャプチャー信号を送信します</p>
+                <button id="captureButton" class="btn-action">Capture</button>
+            </div>
+            
+            <div>
+                <p>センサー画像を生成・表示します</p>
+                <button id="createImageButton" class="btn-secondary">Create & Display Image</button>
+            </div>
+        </div>
+        
+        <p id="status">Ready.</p>
+        <div id="imageContainer">
+        </div>
+
+        <hr class="separator">
+
+        <h2>Senser Status</h2>
+        <div class="senser-grid">
+            <div class="counter-box">
+                <h3>Sun Senser 1</h3>
+                <p id="senser1-value">0</p>
+            </div>
+            <div class="counter-box">
+                <h3>Sun Senser 2</h3>
+                <p id="senser2-value">0</p>
+            </div>
+            <div class="counter-box">
+                <h3>Sun Senser 3</h3>
+                <p id="senser3-value">0</p>
+            </div>
+            <div class="counter-box">
+                <h3>Sun Senser 4</h3>
+                <p id="senser4-value">0</p>
+            </div>
+            <div class="counter-box">
+                <h3>Angle</h3>
+                <p id="angle-value">0.00</p>
+                <div class="angle-dial">
+                    <div class="dial-needle" id="angle-needle"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
